@@ -7,54 +7,45 @@
 **Section:** IV-BSIT-B  
 **Course:** ELEC 4 - Python Programming
 
----
-
 ## Set 1 Activities
 
 ### P1 - Student Grade Calculator
 
-A menu-driven program that calculates student grades, average, highest grade, lowest grade, and pass/fail status.
+A menu-driven program that calculates student grades, average, highest grade, and lowest grade using functions and input validation.
 
 **Folder:** [Open P1 Folder](set1/p1/)
 
-**Run Command:**
-
+**Run:**
 ```bash
 python set1/p1/p1_grade_calculator.py
 ```
 
 **Screenshot:**
 
-![P1 Sample Run](set1/p1/screenshots/p1_sample_run.png)
+![P1 Student Grade Calculator](set1/p1/screenshots/p1_sample_run.png)
 
----
+### P2 - Custom Module
 
-### P2 - Custom Module: student_utils
-
-A program that uses a custom module to calculate the average, pass/fail result, highest grade, and lowest grade.
+A program that uses a custom Python module and demonstrates different ways of importing functions. It also uses a built-in Python module.
 
 **Folder:** [Open P2 Folder](set1/p2/)
 
-**Run Command:**
-
+**Run:**
 ```bash
 python set1/p2/p2_main.py
 ```
 
 **Screenshot:**
 
-![P2 Sample Run](set1/p2/screenshots/p2_sample_run.png)
-
----
+![P2 Custom Module](set1/p2/screenshots/p2_sample_run.png)
 
 ### P3 - Student Record Manager
 
-A menu-driven program that allows users to add, remove, search, and display student records while preventing duplicate entries.
+A program that manages student records using lists and sets. It prevents duplicate entries, searches students by partial name, displays records alphabetically, and allows record removal.
 
 **Folder:** [Open P3 Folder](set1/p3/)
 
-**Run Command:**
-
+**Run:**
 ```bash
 python set1/p3/p3_record_manager.py
 ```
@@ -69,18 +60,15 @@ python set1/p3/p3_record_manager.py
 
 ![P3 Remove Student](set1/p3/screenshots/p3_removed_student.png)
 
-![P3 Display Students](set1/p3/screenshots/p3_display_student.png)
-
----
+![P3 Display Student](set1/p3/screenshots/p3_display_student.png)
 
 ### P4 - Safe Menu Program
 
-A menu-driven program that handles invalid number input, division by zero, missing files, and invalid menu selections using exception handling.
+A menu-driven program that demonstrates exception handling using try, except, else, and finally. It handles invalid numbers, division by zero, missing files, and invalid menu choices.
 
 **Folder:** [Open P4 Folder](set1/p4/)
 
-**Run Command:**
-
+**Run:**
 ```bash
 python set1/p4/p4_exceptions.py
 ```
@@ -95,18 +83,15 @@ python set1/p4/p4_exceptions.py
 
 ![P4 Invalid Menu Choice](set1/p4/screenshots/p4_invalid_menu_choice.png)
 
----
-
 ## Set 2 Activities
 
 ### P5 - Student Information File System
 
-A menu-driven program that allows users to add, display, search, and update student records. It saves student information in a text file so records remain available even after the program is closed.
+A file-based student record management program that allows users to add, display, search, and update student information. It saves records in a text file and loads them when the program starts.
 
 **Folder:** [Open P5 Folder](set2/p5/)
 
-**Run Command:**
-
+**Run:**
 ```bash
 python set2/p5/p5_file_system.py
 ```
@@ -125,16 +110,13 @@ python set2/p5/p5_file_system.py
 
 ![P5 Update Student](set2/p5/screenshots/p5_update_student.png)
 
----
-
 ### P6 - Recursion Toolkit
 
-A menu-driven Python program that uses recursive functions to calculate factorial, generate Fibonacci numbers, find the sum of numbers, and search for an item in a list. It also displays the first n terms of the Fibonacci sequence.
+A menu-driven program that demonstrates recursion through factorial, Fibonacci, sum of numbers, and recursive search. It also displays the first n terms of the Fibonacci sequence.
 
 **Folder:** [Open P6 Folder](set2/p6/)
 
-**Run Command:**
-
+**Run:**
 ```bash
 python set2/p6/p6_recursion.py
 ```
@@ -142,3 +124,18 @@ python set2/p6/p6_recursion.py
 **Screenshot:**
 
 ![P6 Recursion Toolkit](set2/p6/screenshots/p6_recursion_toolkit.png)
+
+### P7 - School System Using Classes
+
+A school system program that demonstrates object-oriented programming using Student, Subject, and Section classes. It allows users to display and update student information, validate grades, and manage students within a section.
+
+**Folder:** [Open P7 Folder](set2/p7/)
+
+**Run:**
+```bash
+python set2/p7/p7_classes.py
+```
+
+**Screenshot:**
+
+![P7 School System](set2/p7/screenshots/p7_school_system.png)
