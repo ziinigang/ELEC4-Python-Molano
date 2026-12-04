@@ -139,3 +139,18 @@ python set2/p7/p7_classes.py
 **Screenshot:**
 
 ![P7 School System](set2/p7/screenshots/p7_school_system.png)
+
+### P8 - Inheritance and Polymorphism
+
+A Python program that demonstrates inheritance and polymorphism using a parent class named Person and two child classes named Student and Teacher. It uses method overriding and a list of different objects to demonstrate polymorphism.
+
+**Folder:** [Open P8 Folder](set2/p8/)
+
+**Run:**
+```bash
+python set2/p8/p8_inheritance.py
+```
+
+**Screenshot:**
+
+![P8 Inheritance and Polymorphism](set2/p8/screenshots/p8_inheritance_output.png)
