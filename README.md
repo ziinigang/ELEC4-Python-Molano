@@ -6,6 +6,8 @@
 **Section:** IV-BSIT-B  
 **Course:** ELEC 4 - Python Programming
 
+---
+
 ## Set 1 Activities
 
 ### P1 - Student Grade Calculator
@@ -91,3 +93,33 @@ python set1/p4/p4_exceptions.py
 ![P4 Missing File](set1/p4/screenshots/p4_missing_file.png)
 
 ![P4 Invalid Menu Choice](set1/p4/screenshots/p4_invalid_menu_choice.png)
+
+---
+
+## Set 2 Activities
+
+### P5 - Student Information File System
+
+A menu-driven program that allows users to add, display, search, and update student records. It saves student information in a text file so records remain available even after the program is closed.
+
+**Folder:** [Open P5 Folder](set2/p5/)
+
+**Run Command:**
+
+```bash
+python set2/p5/p5_file_system.py
+```
+
+**Screenshots:**
+
+![P5 Add Student](set2/p5/screenshots/p5_add_student.png)
+
+![P5 Display Student](set2/p5/screenshots/p5_display_student.png)
+
+![P5 Records Persistence](set2/p5/screenshots/p5_records_persistence.png)
+
+![P5 Search Student](set2/p5/screenshots/p5_search_student.png)
+
+![P5 Student Records](set2/p5/screenshots/p5_student_records.png)
+
+![P5 Update Student](set2/p5/screenshots/p5_update_student.png)
