@@ -1,0 +1,6 @@
+23-LN-5721|Zheena Molano|IV-BSIT-B|92.00
+23-LN-5722|Joseph Molina|IV-BSIT-B|94.00
+23-LN-4800|Danica Cabuay|IV-BSIT-B|92.00
+23-LN-5290|Nathalie Torio|IV-BSIT-B|96.00
+23-LN-5090|Diana Esguerra|IV-BSIT-B|93.00
+23-LN-5720|Kate Inoue|IV-BSIT-B|97.00
