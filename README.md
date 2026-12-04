@@ -1,3 +1,4 @@
+
 # ELEC4-Python-Molano
 
 # ELEC 4 - Python Programming Activities
@@ -123,3 +124,21 @@ python set2/p5/p5_file_system.py
 ![P5 Student Records](set2/p5/screenshots/p5_student_records.png)
 
 ![P5 Update Student](set2/p5/screenshots/p5_update_student.png)
+
+---
+
+### P6 - Recursion Toolkit
+
+A menu-driven Python program that uses recursive functions to calculate factorial, generate Fibonacci numbers, find the sum of numbers, and search for an item in a list. It also displays the first n terms of the Fibonacci sequence.
+
+**Folder:** [Open P6 Folder](set2/p6/)
+
+**Run Command:**
+
+```bash
+python set2/p6/p6_recursion.py
+```
+
+**Screenshot:**
+
+![P6 Recursion Toolkit](set2/p6/screenshots/p6_recursion_toolkit.png)
